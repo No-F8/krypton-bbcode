@@ -1,0 +1,91 @@
+[center][size=18pt][b]💎 KRYPTON (KYP) — Scrypt Proof-of-Work Cryptocurrency[/b][/size] 
+[size=12pt]Fair Launch • Yearly Halvings • 1-Minute Blocks[/size][/center]
+
+[center][b]Ticker[/b]: KYP[/center]
+
+[center][color=lightblue][b][size=14pt]Proof of Work (PoW)[/size][/b][/color]
+[b]Decentralized by Design[/b] Krypton is open to anyone with LTC/DOGE-compatible ASIC miners.  
+[b]Security Through Competition[/b] Miners compete fairly using computational power, not wealth.  
+[b]Equitable Participation[/b] No premine, no VC allocations — Krypton is fair-launched for the community.  
+[/center]
+
+[center][color=lightblue][b][size=14pt]Scrypt Advantages[/size][/b][/color]
+[b]Proven Algorithm[/b] Scrypt has powered Litecoin and Dogecoin for over a decade.  
+[b]Hardware Accessibility[/b] Large second-hand market of Scrypt ASICs ensures low entry barriers.  
+[b]Sustainable Emission[/b] Predictable yearly halvings create long-term scarcity and network security.  
+[/center]
+
+[center][color=lightblue][b][size=14pt]BLOCK REWARD SCHEDULE[/size][/b][/color]
+
+[table]
+[tr][td][b]Blocks[/td][td]       [b]Reward[/b][/td][/tr]
+[tr][td]1 – 525,599[/td][td]       14.269 KYP[/td][/tr]
+[tr][td]525,600 – 1,051,199[/td][td]       7.134 KYP[/td][/tr]
+[tr][td]1,051,200 – 1,576,799[/td][td]       3.567 KYP[/td][/tr]
+[tr][td]1,576,800 – 2,102,399[/td][td]       1.783 KYP[/td][/tr]
+[tr][td]2,102,400+[/td][td]       0.89 → 1 KYP[/td][/tr]
+[/table]
+[/center]
+
+[center][color=lightblue][b][size=14pt]SPECIFICATIONS[/size][/b][/color]
+
+[table]
+[tr][td][tt]Algorithm:            [/tt][/td][td]Scrypt[/td][/tr]
+[tr][td][tt]Block Time:           [/tt][/td][td]60 seconds[/td][/tr]
+[tr][td][tt]Block Reward:         [/tt][/td][td]14.26940639 KYP (initial)[/td][/tr]
+[tr][td][tt]Coinbase Maturity:    [/tt][/td][td]100 blocks[/td][/tr]
+[tr][td][tt]Retarget:             [/tt][/td][td]Every block[/td][/tr]
+[tr][td][tt]Chain Type:           [/tt][/td][td]Proof-of-Work[/td][/tr]
+[tr][td][tt]Launch Date:          [/tt][/td][td]24 July 2025[/td][/tr]
+[tr][td][tt]Halving:              [/tt][/td][td]50% every 525,600 blocks (~1 year)[/td][/tr]
+[tr][td][tt]Premine:              [/tt][/td][td]None[/td][/tr]
+[tr][td][tt]Max Supply:           [/tt][/td][td]15,000,000 KYP[/td][/tr]
+[tr][td][tt]Smallest Unit:        [/tt][/td][td]Kyposhi (1 KYP = 100,000,000 Kyposhi)[/td][/tr]
+[/table]
+[/center]
+
+[center][color=lightblue][b][size=14pt]WHY KRYPTON?[/size][/b][/color]
+
+💎 Community-first: No premine, no hidden allocations.  
+💎 Fair emission: Predictable halvings ensure long-term value.  
+💎 Efficiency: Lightweight chain optimized for speed and accessibility.  
+💎 Miner-friendly: Compatible with existing LTC/DOGE ASICs.  
+[/center]
+
+[center][color=lightblue][b][size=14pt]DOWNLOADS, LINKS & EXTRAS[/size][/b][/color]
+
+[b]Official Website[/b]  
+[i]https://krypton-project.com/[/i]
+
+[b]Block Explorer[/b]  
+[i]https://krypton-project.com/explorer[/i]
+
+[b]GitHub[/b]  
+[i]https://github.com/Kryptonproject-crypto[/i]
+
+[b]Wallets[/b]  
+[i]https://github.com/Kryptonproject-crypto/Krypton/releases[/i]
+
+[b]Swap Platform[/b]  
+[i]https://krypton-project.com/swap/swap.php[/i] (KYP ⇄ BTC)
+
+[b]API[/b]  
+[i]https://krypton-project.com/swap/api.php[/i]
+
+[center][b]Mining Pools[/b]  
+[i][url=https://miningpoolstats.stream/krypton]https://miningpoolstats.stream/krypton[/url][/i]
+[/center]
+
+[center][b]Social Media[/b]  
+Twitter: https://x.com/Krypton_KYP  
+Discord: https://discord.com/invite/XXXXXX  
+Telegram: https://t.me/Krypton_KYP  
+[/center]
+
+[b]Coin Stats[/b]  
+[i]Coming soon to Coin trackers[/i]  
+
+[b]Centralized Exchanges[/b]  
+⚠️ Always DYOR. Withdraw coins to your wallet after trading.  
+[i]Swap live now: https://krypton-project.com/swap/swap.php[/i]  
+[/center]
